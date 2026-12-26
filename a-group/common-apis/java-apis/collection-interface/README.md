@@ -27,17 +27,17 @@ while(itr.hasNext()) {
 ### Collection subInterfaces and methods
 
 1. Commonly used subInterfaces: [List](https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/List.html)\<E>, [Queue](https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Queue.html)\<E>, and [Set](https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Set.html)\<E>
-2. &#x20;boolean`add(E e):`Ensures that this collection contains the specified element.
-3. &#x20;[`boolean addAll`](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html#addAll-java.util.Collection-)`(`[`Collection`](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html)`<? extends E> c):`Adds all of the elements in the specified collection to this collection.
-4. &#x20;[`boolean lear`](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html#clear--)`();`Removes all of the elements from this collection.
-5. &#x20;[`contains`](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html#contains-java.lang.Object-)`(`[`Object`](https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html) `o);`Returns true if this collection contains the specified element.
-6. &#x20;[`containsAll`](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html#containsAll-java.util.Collection-)`(`[`Collection`](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html)`<?> c);`Returns true if this collection contains all of the elements in the specified collection.
-7. &#x20;boolean remove([Object](https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/Object.html) o): Removes a single instance of the specified element from this collection, if it is present.
-8. &#x20;[`boolean removeAll`](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html#removeAll-java.util.Collection-)`(`[`Collection`](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html)`<?> c);`Removes all of this collection's elements that are also contained in the specified collection.
-9. &#x20;[`removeIf`](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html#removeIf-java.util.function.Predicate-)`(`[`Predicate`](https://docs.oracle.com/javase/8/docs/api/java/util/function/Predicate.html)`<? super` [`E`](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html)`> filter);`Removes all of the elements of this collection that satisfy the given predicate.
-10. &#x20;[`size`](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html#size--)`();`Returns the number of elements in this collection.
-11. &#x20;[Object](https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html)\[][`toArray`](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html#toArray--)`();`Returns an array containing all of the elements in this collection.
-12. &#x20;[`isEmpty`](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html#isEmpty--)`();`Returns true if this collection contains no elements.
+2. boolean add([E](https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html#type-param-E) e)`:`Ensures that this collection contains the specified element.
+3. boolean addAll([Collection](https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html)\<? extends [E](https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html#type-param-E)> c)`:`Adds all of the elements in the specified collection to this collection.
+4. boolean equals([Object](https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/Object.html) o): Removes all of the elements from this collection.
+5. boolean contains([Object](https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/Object.html) o): Returns true if this collection contains the specified element.
+6. boolean containsAll([Collection](https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html)\<?> c): Returns true if this collection contains all of the elements in the specified collection.
+7. boolean remove([Object](https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/Object.html) o): Removes a single instance of the specified element from this collection, if it is present.
+8. boolean removeAll([Collection](https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html)\<?> c): Removes all of this collection's elements that are also contained in the specified collection.
+9. default boolean removeIf([Predicate](https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/function/Predicate.html)\<? super [E](https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/util/Collection.html#type-param-E)> filter): Removes all of the elements of this collection that satisfy the given predicate.
+10. &#x20;int size(): Returns the number of elements in this collection.
+11. [Object](https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/Object.html)\[] toArray(): Returns an array containing all of the elements in this collection.
+12. boolean isEmpty(): Returns true if this collection contains no elements.
 
 ## Commonly used methods in Collections Class
 
